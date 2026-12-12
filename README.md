@@ -50,7 +50,7 @@ python3 scripts/validate.py --fetch index.json
   "id": "my-plugin",
   "name": "My Plugin",
   "version": "1.0.0",
-  "description": "Short summary shown in !market.",
+  "description": "Short summary shown in .market.",
   "repo_url": "https://github.com/owner/repo.git",
   "pinned_sha": "0123456789abcdef0123456789abcdef01234567",
   "subdir": "optional/relative/subdir",
