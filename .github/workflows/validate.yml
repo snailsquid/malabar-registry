@@ -1,0 +1,30 @@
+name: Validate Registry
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  validate:
+    name: Validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run validator self-tests
+        run: python3 scripts/validate.py --self-test
+
+      - name: Validate index.json and fetch pinned plugins
+        run: python3 scripts/validate.py --fetch index.json
