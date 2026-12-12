@@ -22,6 +22,39 @@
       "subdir": "examples/plugins/quickpoll",
       "categories": ["polls", "group"],
       "verified": true
+    },
+    {
+      "id": "chores",
+      "name": "Family Chores",
+      "version": "0.1.0",
+      "description": "Track, assign, rotate, and schedule reminders for household chores.",
+      "repo_url": "https://github.com/snailsquid/malabar-family.git",
+      "pinned_sha": "383a0adbc82d7c90ea1b94a6d9648e97d911bc16",
+      "subdir": "chores",
+      "categories": ["family", "productivity", "group"],
+      "verified": true
+    },
+    {
+      "id": "to-buy",
+      "name": "To Buy",
+      "version": "0.1.0",
+      "description": "Shared family grocery and shopping list with store tags, quoted-reply check-off, and staples.",
+      "repo_url": "https://github.com/snailsquid/malabar-family.git",
+      "pinned_sha": "383a0adbc82d7c90ea1b94a6d9648e97d911bc16",
+      "subdir": "to-buy",
+      "categories": ["family", "shopping", "group"],
+      "verified": true
+    },
+    {
+      "id": "remind-me",
+      "name": "Remind Me",
+      "version": "0.1.0",
+      "description": "One-shot and recurring reminders for rooms and DMs with mentions and reply-to-snooze.",
+      "repo_url": "https://github.com/snailsquid/malabar-family.git",
+      "pinned_sha": "383a0adbc82d7c90ea1b94a6d9648e97d911bc16",
+      "subdir": "remind-me",
+      "categories": ["family", "reminders", "utility"],
+      "verified": true
     }
   ]
 }
