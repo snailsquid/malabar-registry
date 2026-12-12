@@ -1,5 +1,7 @@
 # malabar-registry
 
+> **Full documentation:** See the **[Malabar Wiki](https://github.com/snailsquid/malabar-core/wiki)** — especially **[Registry & Publishing](https://github.com/snailsquid/malabar-core/wiki/Registry-and-Publishing)** and **[Building a Plugin](https://github.com/snailsquid/malabar-core/wiki/Building-a-Plugin)**.
+
 Official plugin marketplace index for [`malabar-core`](https://github.com/snailsquid/malabar-core).
 
 `index.json` is a static catalog consumed directly by `malabar-core`'s `MarketplaceRegistry` via GitHub Raw:
