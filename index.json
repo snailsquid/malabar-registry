@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "greeter",
+      "name": "Room Greeter",
+      "version": "1.0.0",
+      "description": "Configurable room greeter with welcome hook and optional secret VIP token.",
+      "repo_url": "https://github.com/snailsquid/malabar-core.git",
+      "pinned_sha": "b7fcefc02cf35579c06810f98056428fbc7b3d91",
+      "subdir": "examples/plugins/greeter",
+      "categories": ["welcome", "utility"],
+      "verified": true
+    },
+    {
+      "id": "quickpoll",
+      "name": "Quick Poll",
+      "version": "1.0.0",
+      "description": "Timed group polls with quoted-reply voting and persisted auto-close timers.",
+      "repo_url": "https://github.com/snailsquid/malabar-core.git",
+      "pinned_sha": "b7fcefc02cf35579c06810f98056428fbc7b3d91",
+      "subdir": "examples/plugins/quickpoll",
+      "categories": ["polls", "group"],
+      "verified": true
+    }
+  ]
+}
